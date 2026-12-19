@@ -6,3 +6,4 @@ Bu depoda derslerde ve ödevlerde yeni öğrendiğim konuları kısa notlar hali
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 19.12.2026 | C++ new[] ve delete[] kullanımı | [bellek-yonetimi/new-delete.md](bellek-yonetimi/new-delete.md) |
